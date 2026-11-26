@@ -23,7 +23,7 @@ Muốn tui làm mục nào, bạn chỉ cần nhắn tên mục đó.
 
 ## Việc của bạn khi về nhà (cần máy ở nhà hoặc Word)
 
-Báo cáo `bao-cao/Group01.docx` (còn 12 chỗ tô vàng):
+Báo cáo `bao_cao_day_du/bao_cao_day_du.docx` (còn 12 chỗ tô vàng):
 
 - [ ] Mở bằng Word, chuột phải vào mục lục → **Update Field → Update entire table** để có số trang
 - [ ] Lướt các trang mới xem bố cục: mục 2.11 (Bảng 2.6–2.8, Hình 2.7), mục 3.5 (Hình 3.16–3.24), mục 5.6
@@ -52,7 +52,7 @@ Hiểu quy trình SDD để tự trình bày:
 
 ## Tui làm được: báo cáo và bảo vệ
 
-- [x] Viết báo cáo `bao-cao/Group01.docx` (còn các chỗ tô vàng cần bạn điền)
+- [x] Viết báo cáo `bao_cao_day_du/bao_cao_day_du.docx` (còn các chỗ tô vàng cần bạn điền)
 - [x] Vẽ sơ đồ use case, ERD và sơ đồ tuần tự
 - [x] Lập bảng test case từ các bài kiểm thử đã có
 - [ ] Làm slide thuyết trình (thầy không yêu cầu)

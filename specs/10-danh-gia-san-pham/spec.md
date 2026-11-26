@@ -47,7 +47,7 @@ Nhạc cụ là món đồ khá đắt, người mua thường muốn nghe ý ki
 
 ## 5. Tiêu chí nghiệm thu
 
-Bài test tự động nằm trong `test/api.test.js`, chạy bằng `npm test`. Tiêu chí thủ công đã bấm thử bằng Chrome ngày 04/11/2026 trên dữ liệu `npm run demo`; ảnh chụp trong `bao-cao/hinh/17` đến `25`.
+Bài test tự động nằm trong `test/api.test.js`, chạy bằng `npm test`. Tiêu chí thủ công đã bấm thử bằng Chrome ngày 04/11/2026 trên dữ liệu `npm run demo`; ảnh chụp trong `bao_cao_day_du/hinh/17` đến `25`.
 
 | Mã | Tiêu chí | Kiểm tra |
 |---|---|---|

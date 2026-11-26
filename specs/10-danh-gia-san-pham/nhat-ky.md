@@ -85,7 +85,7 @@ AI viết giao diện, rồi viết một script điều khiển Chrome để b�
 
 - `npm test`: **27/27 qua** (20 bài cũ + 7 bài mới).
 - Bấm thử trên Chrome: **13/13 mục đạt**, gồm DG-12 đến DG-15, hiệu ứng chọn sao, tab quản trị, màn hình điện thoại không tràn ngang, không có lỗi JavaScript.
-- Ảnh chụp cho báo cáo: `bao-cao/hinh/17` đến `25`.
+- Ảnh chụp cho báo cáo: `bao_cao_day_du/hinh/17` đến `25`.
 - Mọi tiêu chí trong [spec.md](spec.md) đã được ghi cách kiểm tra cụ thể.
 
 ### File đã thay đổi

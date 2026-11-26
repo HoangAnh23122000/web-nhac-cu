@@ -81,7 +81,7 @@ server/
 test/            Kiểm thử tự động
 specs/           Đặc tả chức năng theo quy trình SDD (xem specs/README.md)
 data/            File cơ sở dữ liệu (tự tạo khi chạy)
-ban-goc/         Bản frontend trước khi nối máy chủ
+web-giao-dien/   Website bản đầu: chỉ có giao diện, chưa có máy chủ
 ```
 
 Nguồn và giấy phép ảnh: xem `public/images/CREDITS.md`.
