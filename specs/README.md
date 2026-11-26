@@ -39,3 +39,13 @@ Nhờ vậy có thể chỉ ra từng yêu cầu đã được kiểm tra ở đ
 ## Mẫu
 
 Bắt đầu chức năng mới bằng cách chép thư mục [_mau/](_mau/) thành `specs/<số>-<tên>/`.
+
+## Lệnh hỗ trợ trong Claude Code
+
+| Lệnh | Việc làm |
+|---|---|
+| `/spec_plan <mô tả chức năng>` | Soạn `spec.md` (có thể kèm hình giao diện), dừng chờ nhóm duyệt; sau khi duyệt thì soạn `plan.md` và dừng chờ duyệt tiếp. Mỗi bước được ghi vào `nhat-ky.md`. |
+| `/spec_plan <mã>` | Làm tiếp một đặc tả đang dở, ví dụ `/spec_plan 11`. |
+| `/spec_tasks_code <mã>` | Sau khi plan được duyệt: soạn `tasks.md`, dừng chờ duyệt; rồi code và test **từng việc một**, dừng sau mỗi việc cho nhóm xem. Gọi lại lệnh để làm tiếp việc còn dở. |
+
+Các lệnh được định nghĩa trong [.claude/commands/](../.claude/commands/).
